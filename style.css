@@ -1,0 +1,174 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #c87bf2, #cb47e8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.section {
+  background: rgb(225, 85, 238,0.5);
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+  max-width: 350px;
+  width: 100%;
+  transition: transform 0.3s ease;
+  position: relative;
+}
+
+.section:hover {
+  transform: scale(1.02);
+}
+
+.heading h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+#audio-title {
+  font-size: 1rem;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+#cover {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid white;
+  margin: 15px 0;
+}
+
+/* Progress Bar */
+#progress {
+  width: 100%;
+  height: 15px;
+  margin: 15px 0;
+  border-radius: 10px;
+  background: linear-gradient(to right, green, yellow);
+  appearance: none;
+}
+#progress::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  margin-top: 0px;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin: 20px 0;
+}
+
+.controls button {
+  background: #fff;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s;
+  width: 50px;
+  height: 50px;
+  font-size: 1.2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#play {
+  width: 80px;
+  height: 80px;
+  font-size: 1.5rem;
+}
+
+.controls button:hover {
+  transform: scale(1.2);
+}
+
+/* Volume */
+#volume {
+  width: 100px; /* Horizontal width */
+  height: 6px;  /* Thin bar */
+  margin-top: 10px;
+  background: linear-gradient(to right, green, yellow); /* Horizontal gradient */
+  border-radius: 5px;
+  appearance: none;
+}
+
+#volume::-webkit-slider-thumb {
+  appearance: none;
+  height: 12px;
+  width: 12px;
+  background: white;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.volume-container {
+  display: flex;
+  flex-direction: row; /* Changed from column to row */
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+#mute {
+  background: white;
+  border: none;
+  border-radius: 50%;
+  padding: 8px;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.2s ease;
+}
+
+#mute img {
+  width: 20px;
+  height: 20px;
+}
+
+#mute:hover {
+  transform: scale(1.2);
+}
+
+@keyframes rotate {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+#cover.rotate {
+  animation: rotate 8s linear infinite;
+}
+
+/* Time display styling */
+#time-display {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #fff;
+}

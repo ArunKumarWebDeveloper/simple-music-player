@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music Player</title>
+  <link rel="icon" href="./Assets/previous_4028579.png" />
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://kit.fontawesome.com/f6dd2b631c.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <section class="section">
+    <div class="heading">
+      <h1>Music Player</h1>
+      <div id="audio-title">
+      <h3 >Beliver</h3>
+      <p> Imagine Dargons </p>
+      </div>
+    </div>
+
+    <div class="player">
+      <img id="cover" src="./Assets/4480691.jpg" alt="Song Cover" />
+
+  <audio id="audio" src="./Assets/Imagine Dragons - Believer (Lyrics).mp3"></audio>
+
+  <!-- Progress Bar -->
+  <input type="range" id="progress" value="0" min="0" max="100" step="1" />
+<div id="time-display">00:00 / 00:00</div>
+  <div class="controls">
+    <button id="prev"><i class="fa-solid fa-angles-left"></i></button>
+    <button id="play"><i class="fa-solid fa-play"></i></button>
+    <button id="next"><i class="fa-solid fa-angles-right"></i></button>
+  </div>
+
+
+  <!-- Volume Controls -->
+  <div class="volume-container">
+    <button id="mute"><i class="fa-solid fa-volume-xmark"></i>
+    </button>
+    <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5" />
+  </div>
+    </div>
+    
+    <script src="./script.js"></script>
+  </section>
+  <script src="./script.js"></script>
+</body>
+</html>
